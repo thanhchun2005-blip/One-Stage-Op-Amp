@@ -10,7 +10,7 @@
   2. **Nguyễn Đức Phương** - MSSV: `23119097`
   3. **Ngô Quốc Tiến** - MSSV: `23119112`
 * **Thời gian thực hiện:** Tháng 04 năm 2026
-* **Đơn vị:** Khoa Điện - Điện tử, Trường Đại học Công nghệ Kỹ thuật Thành phố Hồ Chí Minh (HUTECH)
+* **Đơn vị:** Khoa Điện - Điện tử, Trường Đại học Công nghệ Kỹ thuật Thành phố Hồ Chí Minh
 
 ---
 
@@ -332,5 +332,3 @@ Mô phỏng Transient (đáp ứng thời gian) sau hiệu chỉnh khi cấp tí
 2. **AIC Design Tutorial** – *Single Stage Op-Amp Design Procedure*, [Link tài liệu](https://aicdesign.org/wp-content/uploads/2018/12/41_Single_Stage_Op_Amp_Design180817.pdf).
 3. **Bài giảng Thiết kế vi mạch tương tự** - PGS.TS Võ Minh Huân.
 
----
-*(Bản báo cáo hoàn chỉnh được xuất bản bởi nhóm nghiên cứu vi mạch tương tự HUTECH).*
