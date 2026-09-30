@@ -6,9 +6,9 @@
 ### **Thông tin chung**
 * **Giảng viên hướng dẫn:** PGS.TS Võ Minh Huân
 * **Sinh viên thực hiện (Nhóm):**
-  1. **Nguyễn Thành Trung** - MSSV: `23119117`
-  2. **Nguyễn Đức Phương** - MSSV: `23119097`
-  3. **Ngô Quốc Tiến** - MSSV: `23119112`
+  1. **Nguyễn Thành Trung**
+  2. **Nguyễn Đức Phương**
+  3. **Ngô Quốc Tiến**
 * **Thời gian thực hiện:** Tháng 04 năm 2026
 * **Đơn vị:** Khoa Điện - Điện tử, Trường Đại học Công nghệ Kỹ thuật Thành phố Hồ Chí Minh
 
